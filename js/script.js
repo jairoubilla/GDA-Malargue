@@ -296,3 +296,44 @@ document.addEventListener("keydown", function (event) {
         limpiarLogin();
     }
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+    const modal = document.getElementById("modal-ministerio");
+    const botonesVerMas = document.querySelectorAll(".boton-ver-mas");
+    const botonCerrar = document.querySelector(".cerrar-modal");
+
+    const modalTitulo = document.getElementById("modal-titulo");
+    const modalDescripcion = document.getElementById("modal-descripcion");
+    const modalTiempo = document.getElementById("modal-tiempo");
+
+    // Verificar que los elementos existan en la página antes de activar los eventos
+    if (modal && botonesVerMas.length > 0 && botonCerrar) {
+        
+        // 1. Abrir el modal e inyectar los datos correctos
+        botonesVerMas.forEach(boton => {
+            boton.addEventListener("click", () => {
+                const titulo = boton.getAttribute("data-titulo");
+                const descripcion = boton.getAttribute("data-descripcion");
+                const horario = boton.getAttribute("data-horario");
+
+                modalTitulo.textContent = titulo;
+                modalDescripcion.textContent = descripcion;
+                modalTiempo.textContent = horario;
+
+                modal.style.display = "flex"; // Muestra la ventana flotante
+            });
+        });
+
+        // 2. Cerrar la ventana al hacer clic en la (X)
+        botonCerrar.addEventListener("click", () => {
+            modal.style.display = "none";
+        });
+
+        // 3. Cerrar la ventana si hacen clic afuera de la caja oscura
+        window.addEventListener("click", (e) => {
+            if (e.target === modal) {
+                modal.style.display = "none";
+            }
+        });
+    }
+});
