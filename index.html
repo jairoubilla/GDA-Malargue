@@ -1,0 +1,510 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- CONFIGURACION BASICA DEL DOCUMENTO
+        Define idioma, caracteres, escala responsive, titulo, favicon y hojas de estilo. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generación de Adoradores</title>
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+    <!-- ENCABEZADO Y NAVEGACION
+        Contiene el nombre del sitio y los enlaces internos hacia cada seccion. -->
+    <header>
+        <nav>
+            <a href="#inicio" class="marca-header" aria-label="Ir al inicio">
+                <img src="img/logo-gda.jpeg" alt="Logo GDA" class="logo-header">
+                <span>Generación de Adoradores</span>
+            </a>
+
+            <button type="button" class="boton-menu-mobile" id="boton-menu-mobile" aria-label="Abrir menu"
+                aria-expanded="false">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <ul id="menu-principal">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#ministerios">Ministerios</a></li>
+                <li><a href="#devocionales">Devocionales</a></li>
+                <li><a href="#estudios">Estudios</a></li>
+                <li><a href="#horarios">Horarios</a></li>
+                <li><a href="#avisos">Avisos</a></li>
+                <li><a href="#eventos">Eventos</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="#generosidad">Ofrendas</a></li>
+                <li><a href="#login-modal" class="boton-login-menu">Administradores</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- SECCION INICIO / HERO
+            Es la primera pantalla que ve el usuario. Muestra logo, lema y boton principal. -->
+        <section id="inicio">
+            <div class="hero-contenido">
+                <div class="logo-principal-contenedor">
+                    <img src="img/logo-gda.jpeg" alt="Logo GDA Malargüe" class="logo-principal">
+                </div>
+
+                <p class="lema-iglesia">"Una generación que adora en espíritu y verdad"</p>
+                <span class="cita-lema">(Juan 4:23)</span>
+
+                <a href="#horarios" class="boton-bienvenida">Conoce nuestros horarios</a>
+            </div>
+        </section>
+
+        <!-- SECCION NOSOTROS
+            Presenta una breve descripcion de la iglesia y una imagen representativa. -->
+        <section id="nosotros">
+            <div class="contenedor-nosotros">
+                <div class="nosotros-texto">
+                    <h2>Quiénes Somos</h2>
+                    <p>Generación de Adoradores (GDA) es una casa de fe donde nuestro mayor deseo es levantar el nombre
+                        de Jesús a través de la adoración apasionada y la palabra de Dios.</p>
+                    <p>Creemos en una iglesia activa, unida y comprometida con transformar vidas en nuestra comunidad,
+                        dándole un lugar especial a cada generación.</p>
+                </div>
+
+                <div class="nosotros-imagen">
+                    <img src="img/iglesia-gda.jpeg" alt="Iglesia GDA">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCION MINISTERIOS
+            Muestra tarjetas con las areas de servicio principales de la iglesia. -->
+        <section id="ministerios">
+            <h2>Nuestros Ministerios</h2>
+            <p class="subtitulo-seccion">Hay diferentes funciones, pero un mismo Dios que lo hace todo. Aqui tienes un
+                lugar para servir.</p>
+
+            <div class="contenedor-tarjetas">
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1465847899084-d164df4dedc6?q=80&w=400"
+                        alt="Ministerio de Alabanza">
+                    <div class="tarjeta-info">
+                        <h3>Adoración (GDA)</h3>
+                        <p>Guiamos a la congregación a conectarse con Dios a través de la música, el canto y un corazón
+                            rendido.</p>
+                        <button class="boton-ver-mas"
+                                data-titulo="Adoración (GDA)"
+                                data-descripcion="Nos dedicamos a guiar a la iglasia en la alabanzay la adoración en cada reunión.
+                                Si tocás algún instrumento, cantás o tenés pasión por los aspectostécnicos del sonido y las pantallas,
+                                este es tu lugar para servir al Señor con excelencia."
+                                data-horario="Ensayos los Dias a las horas">
+                            Ver en que se trabaja
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=400"
+                        alt="Ministerio de Jóvenes">
+                    <div class="tarjeta-info">
+                        <h3>Jóvenes con Propósito</h3>
+                        <p>Un espacio dinámico para adolescentes y jóvenes que buscan crecer en su fe, hacer amigos y
+                            marcar la diferencia.</p>
+                        <button class="boton-ver-mas"
+                                data-titulo="Jóvenes con Propósito"
+                                data-descripcion="Trabajamos activamente en el acompañamiento, crecimiento espiritual y comunión de los adolescentes y jóvenes.
+                                Organizamos reuniones semanales con debates biblicos aplicados a la vida real, tiempos de recreación, campamentos y salidas de servicio a la comunidad."
+                                data-horario="Reuniones los Dias a las horas">
+                            Ver en que se trabaja
+                        </button>
+                    </div>
+                </article>
+
+                <article class="tarjeta">
+                    <img src="https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?q=80&w=400"
+                        alt="Ministerio de Niños">
+                    <div class="tarjeta-info">
+                        <h3>GDA Kids</h3>
+                        <p>La escuelita bíblica donde los más chicos aprenden la palabra de Dios de forma divertida, con
+                            juegos y amor.</p>
+                        <button class="boton-ver-mas"
+                                data-titulo="GDA Kids"
+                                data-descripcion="Nos enfocamos en sembrar la Palabra de Dios en el corazón de los niños desde temprana edad. Preparamos clases dinámicas e interactivas
+                                adaptadas a sus edades utilizando manualidades, historias, títeres, canciones y juegos que les enseñan principios y valores cristianos."
+                                data-horario="Reuniones los Dias a las horas">
+                            Ver en que se trabaja
+                        </button>
+                    </div>
+                </article>
+            </div>
+
+            <!-- Modal para mostrar detalles del ministerio -->
+            <div id="modal-ministerio" class="modal">
+                <div class="contenido-modal">
+                    <span class="cerrar-modal">&times;</span>
+                    <h2 id="modal-titulo">Título del Ministerio</h2>
+                    <div class="separador-dorado"></div>
+                    <p id="modal-descripcion">Descripción del ministerio</p>
+                    <p class="modal-horario"><strong>Horario de reunión:</strong><span id="modal-tiempo"></span></p>
+                </div>
+            </div>
+        </section>
+
+        <section id="devocionales">
+            <h2>Devocionales Diarios</h2>
+            <p class="subtitulo-seccion">Un momento a solas con Dios. Renová tus fuerzas cada mañana.</p>
+
+            <div class="contenedor-devocionales">
+
+                <div class="devocional-card">
+                    <div class="devocional-dia">Día 1</div>
+                    <h3>Renovando la Mente</h3>
+                    <span class="devocional-pasaje"><i class="fas fa-book-open"></i> Romanos 12:2</span>
+                    <p class="devocional-texto">
+                        El mundo ruge con fuerza intentando moldear nuestros pensamientos, miedos y prioridades. Pero la
+                        palabra nos invita a no amoldarnos, sino a transformarnos mediante la renovación de nuestra
+                        mente. Dedicá los primeros 5 minutos de tu día a enfocar tu mirada en lo eterno, no en lo
+                        pasajero.
+                    </p>
+                    <div class="devocional-oracion">
+                        <strong>Oración:</strong> Señor, te entrego mis pensamientos hoy. Limpiá mi mente de ansiedades
+                        y ayudame a mirar cada situación con los ojos de la fe. Amén.
+                    </div>
+                </div>
+
+                <div class="devocional-card">
+                    <div class="devocional-dia">Día 2</div>
+                    <h3>Fuerzas en la Tormenta</h3>
+                    <span class="devocional-pasaje"><i class="fas fa-book-open"></i> Isaías 40:29</span>
+                    <p class="devocional-texto">
+                        Caminar en tus propias fuerzas te va a cansar tarde o temprano. Dios no nos pide que seamos
+                        superhéroes, nos pide que dependamos de Él. Él da esfuerzo al cansado y multiplica las fuerzas
+                        al que no tiene ningunas. Si hoy te despertaste sin ganas, este es el momento de decirle: "Dios,
+                        voy con tus fuerzas, no con las mías".
+                    </p>
+                    <div class="devocional-oracion">
+                        <strong>Oración:</strong> Padre, reconozco que estoy cansado. Dejo mis cargas en tu altar y me
+                        levanto creyendo que tus fuerzas me sostienen hoy. Amén.
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN ESTUDIOS BÍBLICOS -->
+        <section id="estudios">
+            <h2>Estudios Bíblicos</h2>
+            <p class="subtitulo-seccion">Profundizá en la palabra de Dios con nuestras guías de estudio semanales.</p>
+
+            <div class="contenedor-estudios">
+
+                <!-- Estudio 1 -->
+                <div class="estudio-item">
+                    <div class="estudio-encabezado">
+                        <span class="estudio-serie">Serie: Caminando en la Verdad</span>
+                        <span class="estudio-fecha">Reciente</span>
+                    </div>
+                    <h3>Lección 1: La Importancia de la Adoración</h3>
+                    <p class="estudio-versiculo">"Mas la hora viene, y ahora es, cuando los verdaderos adoradores
+                        adorarán al Padre en espíritu y en verdad..." — Juan 4:23</p>
+                    <p class="estudio-resumen">En este estudio profundizamos en lo que significa adorar desde el
+                        corazón, analizando el diseño original que Dios pensó para sus hijos.</p>
+                    <a href="#" class="boton-estudio"><i class="fas fa-file-pdf"></i> Descargar Guía PDF</a>
+                </div>
+
+                <!-- Estudio 2 -->
+                <div class="estudio-item">
+                    <div class="estudio-encabezado">
+                        <span class="estudio-serie">Serie: Fundamentos de la Fe</span>
+                        <span class="estudio-fecha">Hace 1 semana</span>
+                    </div>
+                    <h3>Lección 2: Permanecer en su Palabra</h3>
+                    <p class="estudio-versiculo">"Lámpara es a mis pies tu palabra, y lumbrera a mi camino." — Salmo
+                        119:105</p>
+                    <p class="estudio-resumen">Descubrí herramientas prácticas para armar tu devocional diario, mantener
+                        una lectura constante y entender las escrituras de forma simple.</p>
+                    <a href="#" class="boton-estudio"><i class="fas fa-file-pdf"></i> Descargar Guía PDF</a>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- SECCION HORARIOS
+            Organiza los dias, reuniones y horarios en una tabla facil de leer. -->
+        <section id="horarios">
+            <h2>Nuestros Horarios</h2>
+            <p class="subtitulo-seccion">Te esperamos para compartir juntos un tiempo especial.</p>
+
+            <div class="contenedor-tabla">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Día</th>
+                            <th>Reunión</th>
+                            <th>Hora</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Domingos</td>
+                            <td><strong>Reunión General de Adoración</strong></td>
+                            <td>19:00 hs</td>
+                        </tr>
+                        <tr>
+                            <td>Miércoles</td>
+                            <td>Estudio Bíblico / Oración</td>
+                            <td>20:00 hs</td>
+                        </tr>
+                        <tr>
+                            <td>Sábados</td>
+                            <td>Reunión de Jóvenes</td>
+                            <td>18:30 hs</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SECCION AVISOS
+            Muestra comunicaciones importantes. El administrador puede editar el aviso destacado. -->
+        <section id="avisos">
+            <h2>Avisos de la Semana</h2>
+            <p class="subtitulo-seccion">Informacion importante para la familia GDA.</p>
+
+            <div class="contenedor-avisos">
+                <article class="aviso-principal">
+                    <div class="icono-aviso">
+                        <i class="fas fa-bullhorn"></i>
+                    </div>
+
+                    <div>
+                        <h3 data-admin-text="avisoTitulo">Reunión especial de oración</h3>
+                        <p data-admin-text="avisoTexto">Este miércoles nos reunimos para orar por las familias, la
+                            ciudad
+                            y los proyectos de la iglesia.</p>
+                    </div>
+                </article>
+
+                <article class="aviso-secundario">
+                    <i class="fas fa-hands-praying"></i>
+                    <span>Podés enviar tu pedido de oración desde el formulario de contacto.</span>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCION EVENTOS
+            Destaca actividades proximas o importantes para la comunidad. -->
+        <section id="eventos">
+            <h2>Próximos Eventos</h2>
+
+            <div class="contenedor-eventos">
+                <article class="evento-item">
+                    <div class="evento-fecha">
+                        <span class="dia">12</span>
+                        <span class="mes">Jul</span>
+                    </div>
+
+                    <div class="evento-detalle">
+                        <h3 data-admin-text="eventoTitulo">Congreso de Adoradores GDA</h3>
+                        <p data-admin-text="eventoTexto">Un fin de semana entero dedicado a capacitarnos y buscar la
+                            presencia de Dios junto a
+                            invitados especiales.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCION GALERIA
+            Reune imagenes de reuniones, alabanza y vida comunitaria. -->
+        <section id="galeria">
+            <h2>Nuestra Galería</h2>
+            <p class="subtitulo-seccion">Momentos compartidos en nuestra casa.</p>
+
+            <div class="contenedor-galeria">
+                <div class="foto-galeria">
+                    <img src="https://images.unsplash.com/photo-1444212477490-ca407925329e?q=80&w=400"
+                        alt="Reunion GDA 1">
+                </div>
+                <div class="foto-galeria">
+                    <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?q=80&w=400"
+                        alt="Alabanza GDA">
+                </div>
+                <div class="foto-galeria">
+                    <img src="https://images.unsplash.com/photo-1543807535-eceef0bc6599?q=80&w=400" alt="Comunidad GDA">
+                </div>
+                <div class="foto-galeria">
+                    <img src="https://images.unsplash.com/photo-1515162305285-0293e4767cc2?q=80&w=400"
+                        alt="Oración GDA">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN GENEROSIDAD / OFRENDAS -->
+        <section id="generosidad">
+            <div class="contenedor-generosidad">
+
+                <!-- Bloque de Texto Explicativo -->
+                <div class="generosidad-texto">
+                    <h2>Apoyá la Obra</h2>
+                    <p class="lema-generosidad">"Cada uno dé como propuso en su corazón: no con tristeza, ni por
+                        necesidad, porque Dios ama al dador alegre." — 2 Corintios 9:7</p>
+                    <p class="explicacion-generosidad">
+                        En GDA Malargüe nuestro único interés son las almas y compartir el amor de Jesús. Si nace de tu
+                        corazón apoyar el sostenimiento de nuestra casa, los ministerios de niños, jóvenes y la ayuda
+                        social que brindamos en nuestra comunidad, aquí te dejamos los datos para hacerlo de forma
+                        voluntaria. ¡Dios te bendiga!
+                    </p>
+                </div>
+
+                <!-- Bloque con los Datos de la Cuenta (CBU/Alias) -->
+                <div class="generosidad-datos">
+                    <h3>Datos Bancarios</h3>
+                    <div class="tarjeta-banco">
+                        <p><strong>Banco:</strong> Banco Nación (o el que use la iglesia)</p>
+                        <p><strong>Titular:</strong> Iglesia GDA Malargüe</p>
+                        <p><strong>CBU:</strong> 0110123456789012345678</p>
+                        <p><strong>Alias:</strong> GDA.MALARGUE.OBRA</p>
+                    </div>
+                    <p class="nota-banco">* Podés realizar una transferencia bancaria o Mercado Pago usando el Alias de
+                        forma 100% voluntaria.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCION CONTACTO
+            Incluye formulario, datos de contacto y enlaces a redes sociales. -->
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <p class="subtitulo-seccion">¿Tenés alguna consulta o pedido de oración? Escribinos.</p>
+
+            <div class="contenedor-contacto">
+                <form class="formulario-contacto" id="formulario-contacto">
+                    <div class="grupo-contacto">
+                        <label for="nombre">Nombre completo</label>
+                        <i class="fas fa-user"></i>
+                        <input id="nombre" name="nombre" type="text" placeholder="Tu Nombre completo" required>
+                    </div>
+
+                    <div class="grupo-contacto">
+                        <label for="email">Correo electrónico</label>
+                        <i class="fas fa-envelope"></i>
+                        <input id="email" name="email" type="email" placeholder="Tu correo electrónico" required>
+                    </div>
+
+                    <div class="grupo-contacto">
+                        <label for="mensaje">Mensaje</label>
+                        <i class="fas fa-comment-alt"></i>
+                        <textarea id="mensaje" name="mensaje"
+                            placeholder="Escribí tu mensaje o pedido de oración acá..." rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit" class="boton-enviar">
+                        <i class="fab fa-whatsapp"></i> Enviar por WhatsApp
+                    </button>
+                </form>
+
+                <div class="datos-contacto">
+                    <h3>Visitanos o Escribinos</h3>
+                    <p><i class="fas fa-location-dot"></i> <strong>Dirección:</strong>Ingeniero Barrera 2350, Malargüe,
+                        Mendoza, Argentina</p>
+                    <p><i class="fas fa-phone"></i> <strong>Teléfono / WhatsApp:</strong> 5492604313196</p>
+                    <p><i class="fas fa-envelope"></i> <strong>Email:</strong> a confirmar</p>
+
+                    <div class="redes-sociales">
+                        <p>Nuestras Redes:</p>
+                        <a href="#" class="link-red" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="link-red" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        <a href="#" class="link-red" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODAL DE LOGIN PARA ADMINISTRADORES
+            Ventana emergente reservada para personas autorizadas de la iglesia. -->
+        <div id="login-modal" class="modal-fondo">
+            <div class="modal-caja">
+                <a href="#" class="modal-cerrar">&times;</a>
+
+                <h3>Acceso Administradores</h3>
+                <p>Ingreso reservado para el equipo autorizado de GDA.</p>
+
+                <form class="formulario-login" id="admin-login-form">
+                    <div class="grupo-input">
+                        <i class="fas fa-user"></i>
+                        <input type="text" name="usuario" placeholder="Usuario administrador" autocomplete="username"
+                            required>
+                    </div>
+
+                    <div class="grupo-input">
+                        <i class="fas fa-lock"></i>
+                        <input type="password" name="password" placeholder="Contraseña administrativa"
+                            autocomplete="current-password" required>
+                    </div>
+
+                    <p class="nota-admin">Solo administradores autorizados pueden ingresar.</p>
+                    <p class="mensaje-login" id="mensaje-login" aria-live="polite"></p>
+
+                    <button type="submit" class="boton-ingresar">Ingresar como administrador</button>
+                </form>
+
+                <div class="panel-admin oculto" id="panel-admin">
+                    <p class="estado-admin"><i class="fas fa-circle-check"></i> Sesión de administrador activa.</p>
+
+                    <div class="admin-resumen">
+                        <h4>Panel rapido</h4>
+                        <ul>
+                            <li><strong>Evento activo:</strong> <span data-admin-text="eventoTitulo">Congreso de
+                                    Adoradores GDA</span></li>
+                            <li><strong>Horario principal:</strong> Domingos 19:00 hs</li>
+                            <li><strong>Módulo:</strong> avisos y eventos con guardado local</li>
+                        </ul>
+                    </div>
+
+                    <form class="formulario-admin" id="formulario-admin-contenido">
+                        <label for="admin-aviso-titulo">Titulo del aviso</label>
+                        <input id="admin-aviso-titulo" name="avisoTitulo" type="text">
+
+                        <label for="admin-aviso-texto">Texto del aviso</label>
+                        <textarea id="admin-aviso-texto" name="avisoTexto" rows="3"></textarea>
+
+                        <label for="admin-evento-titulo">Título del evento</label>
+                        <input id="admin-evento-titulo" name="eventoTitulo" type="text">
+
+                        <label for="admin-evento-texto">Descripción del evento</label>
+                        <textarea id="admin-evento-texto" name="eventoTexto" rows="3"></textarea>
+
+                        <button type="submit" class="boton-admin">
+                            <i class="fas fa-floppy-disk"></i> Guardar cambios
+                        </button>
+                    </form>
+
+                    <div class="admin-acciones">
+                        <button type="button" class="boton-admin" id="marcar-evento-destacado">
+                            <i class="fas fa-star"></i> Destacar evento
+                        </button>
+                        <button type="button" class="boton-admin boton-secundario-admin" id="restaurar-contenido">
+                            <i class="fas fa-rotate-left"></i> Restaurar textos
+                        </button>
+                        <button type="button" class="boton-admin boton-cerrar-sesion" id="cerrar-sesion-admin">
+                            <i class="fas fa-right-from-bracket"></i> Cerrar sesión
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- PIE DE PAGINA
+        Cierre del sitio con copyright y credito del proyecto. -->
+    <footer>
+        <p>&copy; 2026 Generación de Adoradores (GDA). Diseñado con pasión.</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
