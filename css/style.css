@@ -1668,3 +1668,23 @@ footer {
     /* Este sí queda lindo en dorado/amarillo */
     font-weight: 600 !important;
 }
+
+/* =========================================================
+   CONTRASTE PARA LOS OBJETIVOS EN "QUIÉNES SOMOS"
+   ========================================================= */
+
+/* Forzamos a que el texto de la lista sea oscuro y legible */
+.objetivos-iglesia ul li {
+    color: #2b2b2b !important; /* Gris oscuro fuerte */
+    font-size: 1rem !important;
+}
+
+/* Forzamos a que los títulos internos (lo que está en negrita) resalten más */
+.objetivos-iglesia ul li strong {
+    color: #111111 !important; /* Negro para los títulos de cada punto */
+}
+
+/* Nos aseguramos de que el párrafo de introducción también sea oscuro */
+.objetivos-iglesia p {
+    color: #2b2b2b !important;
+}
