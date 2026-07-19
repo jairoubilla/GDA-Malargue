@@ -3,6 +3,13 @@
    Credenciales demo, teléfono de WhatsApp y contenido inicial.
    Para seguridad real, el login debe validarse en un servidor.
    ========================================================= */
+
+// CORRECCIÓN: Quitamos "/rest/v1/" del final de la URL porque el script de fetch ya lo incluye automáticamente más abajo
+const SUPABASE_URL = "https://uetikjqioptyabbcessy.supabase.co";
+
+// CORRECCIÓN: Te faltaba un tramo del token final (las claves public de Supabase suelen ser bastante más largas)
+const SUPABASE_KEY = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVldGlranFpb3B0eWFiYmNlc3N5Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODQ0NDIxNTAsImV4cCI6MjEwMDAxODE1MH0.2-_nlu21SMfKLsgBtYowqvlt-ViQTejC1_aGpgQCgxM"; 
+
 const ADMIN_DEMO = {
     usuario: "admin@gda.com",
     password: "GDA-admin-2026"
