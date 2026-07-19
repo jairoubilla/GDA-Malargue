@@ -89,7 +89,7 @@ nav {
     box-shadow: 0 0 10px var(--sombra-dorada);
     transition: transform 0.3s ease, box-shadow 0.3s ease !important;
     animation: brilloLogoSutil 1.2s infinite ease-in-out !important;
-} 
+}
 
 .logo-header:hover {
     transform: scale(1.1) rotate(5deg) !important;
@@ -102,10 +102,12 @@ nav {
         transform: scale(1);
         box-shadow: 0 0 8px var(--sombra-dorada);
     }
+
     50% {
         transform: scale(1.05);
         box-shadow: 0 0 25px #ffcc00;
     }
+
     100% {
         transform: scale(1);
         box-shadow: 0 0 8px var(--sombra-dorada);
@@ -212,10 +214,12 @@ nav ul li a:hover {
     0% {
         transform: translateY(0px);
     }
+
     50% {
         transform: translateY(-12px);
         box-shadow: 0 15px 45px rgba(240, 165, 26, 0.5);
     }
+
     100% {
         transform: translateY(0px);
     }
@@ -447,7 +451,8 @@ section {
 
 #horarios {
     padding: 80px 20px;
-    background-color: #000000; /* Fondo negro como el logo */
+    background-color: #000000;
+    /* Fondo negro como el logo */
     color: #ffffff;
     text-align: center;
 }
@@ -490,7 +495,8 @@ tr:nth-child(even) {
 }
 
 tr:nth-child(odd) {
-    background-color: #080808; /* Negro casi absoluto */
+    background-color: #080808;
+    /* Negro casi absoluto */
 }
 
 td {
@@ -1182,13 +1188,15 @@ footer {
 /* 15. SECCIÓN ESTUDIOS BÍBLICOS */
 #estudios {
     padding: 80px 20px;
-    background-color: #000000; /* Negro absoluto del logo */
+    background-color: #000000;
+    /* Negro absoluto del logo */
     text-align: center;
 }
 
 #estudios h2 {
     font-size: 2.5rem;
-    color: #ffffff; /* Título de la sección en blanco */
+    color: #ffffff;
+    /* Título de la sección en blanco */
     margin-bottom: 10px;
 }
 
@@ -1196,22 +1204,24 @@ footer {
     max-width: 900px;
     margin: 40px auto 0 auto;
     display: flex;
-    flex-direction: column; 
-    gap: 30px;              
+    flex-direction: column;
+    gap: 30px;
 }
 
 .estudio-item {
-    background-color: #111111; /* ¡CAMBIADO! Ahora la tarjeta es gris oscura muy elegante */
-    border-left: 5px solid #ffcc00; 
-    border-radius: 0 8px 8px 0;    
+    background-color: #111111;
+    /* ¡CAMBIADO! Ahora la tarjeta es gris oscura muy elegante */
+    border-left: 5px solid #ffcc00;
+    border-radius: 0 8px 8px 0;
     padding: 30px;
     text-align: left;
-    box-shadow: 0 4px 20px rgba(255, 204, 0, 0.05); /* Sombra con un levísimo brillo dorado */
+    box-shadow: 0 4px 20px rgba(255, 204, 0, 0.05);
+    /* Sombra con un levísimo brillo dorado */
     transition: transform 0.2s;
 }
 
 .estudio-item:hover {
-    transform: translateX(5px); 
+    transform: translateX(5px);
 }
 
 .estudio-encabezado {
@@ -1225,19 +1235,22 @@ footer {
 }
 
 .estudio-serie {
-    color: #ffcc00; 
+    color: #ffcc00;
 }
 
 .estudio-fecha {
-    color: #ffffff;            /* ¡CAMBIADO! Letra blanca para la fecha */
-    background-color: #222222; /* ¡CAMBIADO! Fondo de la cápsula de fecha más oscuro */
+    color: #ffffff;
+    /* ¡CAMBIADO! Letra blanca para la fecha */
+    background-color: #222222;
+    /* ¡CAMBIADO! Fondo de la cápsula de fecha más oscuro */
     padding: 3px 10px;
     border-radius: 20px;
 }
 
 .estudio-item h3 {
     font-size: 1.6rem;
-    color: #ffcc00; /* ¡CAMBIADO! El título de la lección ahora brilla en el dorado del logo */
+    color: #ffcc00;
+    /* ¡CAMBIADO! El título de la lección ahora brilla en el dorado del logo */
     margin-bottom: 15px;
 }
 
@@ -1245,17 +1258,19 @@ footer {
 .estudio-versiculo {
     font-family: 'Georgia', serif;
     font-style: italic;
-    background-color: #1a1505; /* ¡CAMBIADO! Un fondo café/dorado oscuro muy sutil para que resalte */
-    color: #ffffff;            
+    background-color: #1a1505;
+    /* ¡CAMBIADO! Un fondo café/dorado oscuro muy sutil para que resalte */
+    color: #ffffff;
     padding: 15px 20px;
     border-radius: 6px;
     margin-bottom: 15px;
     line-height: 1.5;
-    border-right: 3px solid #ffcc00; 
+    border-right: 3px solid #ffcc00;
 }
 
 .estudio-resumen {
-    color: #cccccc; /* ¡CAMBIADO! Un blanco grisáceo para que el resumen se lea cómodo en la oscuridad */
+    color: #cccccc;
+    /* ¡CAMBIADO! Un blanco grisáceo para que el resumen se lea cómodo en la oscuridad */
     font-size: 1rem;
     line-height: 1.6;
     margin-bottom: 20px;
@@ -1265,8 +1280,10 @@ footer {
 .boton-estudio {
     display: inline-block;
     background-color: transparent;
-    color: #ffcc00;                /* ¡CAMBIADO! Letras doradas */
-    border: 2px solid #ffcc00;     /* ¡CAMBIADO! Borde dorado */
+    color: #ffcc00;
+    /* ¡CAMBIADO! Letras doradas */
+    border: 2px solid #ffcc00;
+    /* ¡CAMBIADO! Borde dorado */
     padding: 10px 20px;
     text-decoration: none;
     font-weight: bold;
@@ -1277,18 +1294,21 @@ footer {
 
 .boton-estudio i {
     margin-right: 8px;
-    color: #ffcc00; 
+    color: #ffcc00;
 }
 
 .boton-estudio:hover {
-    background-color: #ffcc00; /* ¡CAMBIADO! Al pasar el mouse se rellena de dorado */
-    color: #000000;            /* Y las letras pasan a negro absoluto */
+    background-color: #ffcc00;
+    /* ¡CAMBIADO! Al pasar el mouse se rellena de dorado */
+    color: #000000;
+    /* Y las letras pasan a negro absoluto */
 }
 
 /* 16. SECCIÓN DEVOCIONALES DIARIOS */
 #devocionales {
     padding: 80px 20px;
-    background-color: #f4f6f7; /* Fondo gris suave para que contrasten las tarjetas */
+    background-color: #f4f6f7;
+    /* Fondo gris suave para que contrasten las tarjetas */
     text-align: center;
 }
 
@@ -1312,10 +1332,12 @@ footer {
     border-radius: 12px;
     padding: 30px;
     text-align: left;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
-    position: relative; /* Nos permite acomodar el círculo del día de forma libre */
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+    position: relative;
+    /* Nos permite acomodar el círculo del día de forma libre */
     transition: transform 0.3s ease;
-    border-top: 4px solid #1a1a1a; /* Techo negro elegante */
+    border-top: 4px solid #1a1a1a;
+    /* Techo negro elegante */
 }
 
 .devocional-card:hover {
@@ -1325,7 +1347,8 @@ footer {
 /* El círculo dorado del Día */
 .devocional-dia {
     display: inline-block;
-    background-color: #ffcc00; /* Dorado oficial GDA */
+    background-color: #ffcc00;
+    /* Dorado oficial GDA */
     color: #1a1a1a;
     font-weight: bold;
     padding: 6px 14px;
@@ -1364,23 +1387,28 @@ footer {
 
 /* Caja de la oración del día - Estética GDA */
 .devocional-oracion {
-    background-color: #1a1a1a; /* Fondo negro como el logo */
-    color: #ffffff;            /* Letras blancas */
+    background-color: #1a1a1a;
+    /* Fondo negro como el logo */
+    color: #ffffff;
+    /* Letras blancas */
     padding: 15px;
     border-radius: 8px;
     font-size: 0.95rem;
     line-height: 1.5;
-    border-left: 3px solid #ffcc00; /* Detalle dorado al costado */
+    border-left: 3px solid #ffcc00;
+    /* Detalle dorado al costado */
 }
 
 .devocional-oracion strong {
-    color: #ffcc00; /* La palabra "Oración:" resalta en dorado */
+    color: #ffcc00;
+    /* La palabra "Oración:" resalta en dorado */
 }
 
 /* 17. SECCIÓN GENEROSIDAD / OFRENDAS */
 #generosidad {
     padding: 80px 20px;
-    background-color: #080808; /* Tono casi negro para equilibrar los colores */
+    background-color: #080808;
+    /* Tono casi negro para equilibrar los colores */
     color: #ffffff;
     display: flex;
     justify-content: center;
@@ -1391,7 +1419,7 @@ footer {
     display: flex;
     gap: 50px;
     align-items: center;
-    flex-wrap: wrap; 
+    flex-wrap: wrap;
 }
 
 .generosidad-texto {
@@ -1402,7 +1430,8 @@ footer {
 
 .generosidad-texto h2 {
     font-size: 2.5rem;
-    color: #ffcc00; /* Dorado oficial */
+    color: #ffcc00;
+    /* Dorado oficial */
     margin-bottom: 15px;
 }
 
@@ -1413,7 +1442,7 @@ footer {
     font-size: 1.05rem;
     line-height: 1.5;
     margin-bottom: 20px;
-    border-left: 3px solid #ffcc00; 
+    border-left: 3px solid #ffcc00;
     padding-left: 15px;
 }
 
@@ -1436,8 +1465,10 @@ footer {
 }
 
 .tarjeta-banco {
-    background-color: #121212; /* Gris oscuro premium */
-    border: 1px solid #ffcc00;   /* Borde dorado fino */
+    background-color: #121212;
+    /* Gris oscuro premium */
+    border: 1px solid #ffcc00;
+    /* Borde dorado fino */
     border-radius: 8px;
     padding: 25px;
     box-shadow: 0 4px 15px rgba(255, 204, 0, 0.05);
@@ -1454,7 +1485,7 @@ footer {
 }
 
 .tarjeta-banco strong {
-    color: #ffcc00; 
+    color: #ffcc00;
 }
 
 .nota-banco {
@@ -1474,11 +1505,166 @@ footer {
     font-weight: bold;
     cursor: pointer;
     transition: all 0.3s ease;
-    width: 100%; /* Ocupa el ancho de la tarjeta para que sea fácil presionar */
+    width: 100%;
+    /* Ocupa el ancho de la tarjeta para que sea fácil presionar */
 }
 
 .boton-ver-mas:hover {
     background-color: var(--color-dorado);
     color: var(--color-negro);
     box-shadow: 0 0 10px rgba(255, 204, 0, 0.3);
+}
+
+/* =========================================================
+   REVENTAR Y CORREGIR MODAL (FLOTANTE Y LEGIBLE)
+   ========================================================= */
+
+/* El contenedor negro transparente que cubre TODA la pantalla */
+.modal {
+    display: none;
+    position: fixed !important;
+    /* Forzamos a que flote */
+    z-index: 99999 !important;
+    /* Lo ponemos por encima de absolutamente todo */
+    left: 0 !important;
+    top: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    background-color: rgba(0, 0, 0, 0.85) !important;
+    /* Fondo oscuro transparente */
+    backdrop-filter: blur(5px);
+
+    /* Centrado absoluto en el medio del monitor */
+    align-items: center !important;
+    justify-content: center !important;
+}
+
+/* La caja central con la info del ministerio */
+.contenido-modal {
+    background-color: #1a1a1a !important;
+    /* Gris oscuro premium para que contraste */
+    border: 2px solid #ffcc00 !important;
+    /* Borde dorado */
+    padding: 35px !important;
+    border-radius: 12px !important;
+    width: 90% !important;
+    max-width: 500px !important;
+    position: relative !important;
+    box-shadow: 0 0 30px rgba(255, 204, 0, 0.2) !important;
+    text-align: left !important;
+    animation: aparecerModal 0.3s ease forwards;
+}
+
+/* Título principal del ministerio (Dorado) */
+#modal-titulo {
+    color: #ffcc00 !important;
+    font-size: 1.8rem !important;
+    font-weight: bold !important;
+    margin-top: 0 !important;
+    margin-bottom: 10px !important;
+}
+
+/* Línea decorativa dorada */
+.separador-dorado {
+    height: 2px !important;
+    background-color: #ffcc00 !important;
+    width: 60px !important;
+    margin-bottom: 20px !important;
+}
+
+/* DESCRIPCIÓN: Cambiada a blanco grisáceo claro para que se lea perfecto */
+#modal-descripcion {
+    color: #ffffff !important;
+    line-height: 1.6 !important;
+    font-size: 1.05rem !important;
+    margin-bottom: 20px !important;
+}
+
+/* HORARIOS: Texto en blanco con los datos resaltados */
+.modal-horario {
+    color: #ffffff !important;
+    font-size: 1rem !important;
+}
+
+.modal-horario strong {
+    color: #ffcc00 !important;
+    /* "Horario de reunión:" en dorado */
+}
+
+#modal-tiempo {
+    color: #ffffff !important;
+    /* El texto del tiempo en blanco */
+}
+
+/* Botón para cerrar (X) */
+.cerrar-modal {
+    position: absolute !important;
+    top: 15px !important;
+    right: 20px !important;
+    color: #ffffff !important;
+    /* Forzado a blanco para que se vea */
+    font-size: 32px !important;
+    font-weight: bold !important;
+    cursor: pointer !important;
+    line-height: 1 !important;
+    transition: color 0.2s ease;
+}
+
+.cerrar-modal:hover {
+    color: #ffcc00 !important;
+}
+
+/* Animación de entrada */
+@keyframes aparecerModal {
+    from {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    to {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* =========================================================
+   RESET DE COLORES PARA LA TARJETA DE DEVOCIONALES
+   ========================================================= */
+
+/* Forzamos a que la tarjeta mantenga su fondo blanco o gris claro original */
+#devocionales .devocional-card {
+    background-color: #ffffff !important;
+    /* O cambiá por #1a1a1a si tu web es oscura */
+    color: #333333 !important;
+    /* Texto principal en gris oscuro/negro */
+    border: 1px solid rgba(0, 0, 0, 0.1) !important;
+}
+
+/* El título del devocional (Evitamos que se ponga amarillo si no querés) */
+#devo-titulo {
+    color: #222222 !important;
+    /* Color oscuro para el título */
+    font-weight: bold !important;
+}
+
+/* La reflexión diaria en un color gris oscuro ultra legible */
+#devo-texto {
+    color: #555555 !important;
+    line-height: 1.6 !important;
+}
+
+/* La caja de la oración: fondo sutil y texto claro */
+#devo-oracion {
+    background-color: #f9f9f9 !important;
+    color: #444444 !important;
+    border-left: 4px solid var(--color-dorado, #ffcc00) !important;
+    /* Mantiene un detalle dorado elegante al costado */
+    padding: 10px 15px !important;
+}
+
+/* El pasaje bíblico (Icono y texto) */
+#devocionales .devocional-pasaje {
+    color: var(--color-dorado, #ffcc00) !important;
+    /* Este sí queda lindo en dorado/amarillo */
+    font-weight: 600 !important;
 }

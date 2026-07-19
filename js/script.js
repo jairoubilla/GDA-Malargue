@@ -308,7 +308,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     // Verificar que los elementos existan en la página antes de activar los eventos
     if (modal && botonesVerMas.length > 0 && botonCerrar) {
-        
+
         // 1. Abrir el modal e inyectar los datos correctos
         botonesVerMas.forEach(boton => {
             boton.addEventListener("click", () => {
@@ -335,5 +335,58 @@ document.addEventListener("DOMContentLoaded", () => {
                 modal.style.display = "none";
             }
         });
+    }
+});
+
+document.addEventListener("DOMContentLoaded", () => {
+    // 1. TU BANCO DE DEVOCIONALES
+    const listaDevocionales = [
+        {
+            titulo: "Renovando la Mente",
+            pasaje: "Romanos 12:2",
+            texto: "El mundo ruge con fuerza intentando moldear nuestros pensamientos, miedos y prioridades. Pero la palabra nos invita a no amoldarnos, sino a transformarnos mediante la renovación de nuestra mente. Dedicá los primeros 5 minutos de tu día a enfocar tu mirada en lo eterno, no en lo pasajero.",
+            oracion: "Señor, te entrego mis pensamientos hoy. Limpiá mi mente de ansiedades y ayudame a mirar cada situación con los ojos de la fe. Amén."
+        },
+        {
+            titulo: "Fuerzas en la Tormenta",
+            pasaje: "Isaías 40:29",
+            texto: "Caminar en tus propias fuerzas te va a cansar tarde o temprano. Dios no nos pide que seamos superhéroes, nos pide que dependamos de Él. Él da esfuerzo al cansado y multiplica las fuerzas al que no tiene ningunas. Si hoy te despertaste sin ganas, este es el momento de decirle: 'Dios, voy con tus fuerzas, no con las mías'.",
+            oracion: "Padre, reconozco que estoy cansado. Dejo mis cargas en tu altar y me levanto creyendo que tus fuerzas me sostienen hoy. Amén."
+        }
+    ];
+
+    // 2. FUNCIÓN PARA OBTENER EL DÍA DEL AÑO (Del 1 al 365)
+    const obtenerDiaDelAnio = () => {
+        const ahora = new Date();
+        const inicio = new Date(ahora.getFullYear(), 0, 0);
+        const dif = ahora - inicio;
+        const unDia = 1000 * 60 * 60 * 24;
+        return Math.floor(dif / unDia);
+    };
+
+    // 3. CAPTURAR ELEMENTOS DEL HTML
+    const contenedorFecha = document.getElementById("devo-fecha");
+    const contenedorTitulo = document.getElementById("devo-titulo");
+    const contenedorPasaje = document.getElementById("devo-pasaje");
+    const contenedorTexto = document.getElementById("devo-texto");
+    const contenedorOracion = document.getElementById("devo-oracion");
+
+    // 4. INYECTAR CONTENIDO AUTOMÁTICO
+    if (contenedorTitulo && contenedorTexto) {
+        const diaDelAnio = obtenerDiaDelAnio();
+
+        // El operador % hace que rote de manera infinita entre los que tengas cargados
+        const indiceSeleccionado = diaDelAnio % listaDevocionales.length;
+        const devoHoy = listaDevocionales[indiceSeleccionado];
+
+        // Cambiar textos en pantalla
+        contenedorTitulo.textContent = devoHoy.titulo;
+        contenedorPasaje.textContent = devoHoy.pasaje;
+        contenedorTexto.textContent = devoHoy.texto;
+        contenedorOracion.innerHTML = `<strong>Oración:</strong> ${devoHoy.oracion}`;
+
+        // Poner la fecha de hoy estilizada (Ej: "Hoy") o usar la fecha de Argentina
+        const opcionesFecha = { month: 'short', day: 'numeric' };
+        contenedorFecha.textContent = new Date().toLocaleDateString('es-AR', opcionesFecha);
     }
 });
