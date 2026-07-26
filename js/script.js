@@ -397,3 +397,47 @@ document.addEventListener("DOMContentLoaded", () => {
         contenedorFecha.textContent = new Date().toLocaleDateString('es-AR', opcionesFecha);
     }
 });
+
+// =========================================================
+// 10. CARGA DE GALERÍA DESDE SUPABASE
+// =========================================================
+const cargarGaleria = async () => {
+    const contenedor = document.getElementById("galeria-contenedor");
+    if (!contenedor) return;
+
+    try {
+        // Pedimos todas las fotos ordenadas de la más reciente a la más vieja
+        const url = `${SUPABASE_URL}/rest/v1/galeria?select=*&order=creado_en.desc`;
+        const respuesta = await fetch(url, {
+            headers: {
+                'apikey': SUPABASE_KEY,
+                'Authorization': `Bearer ${SUPABASE_KEY}`
+            }
+        });
+
+        const fotos = await respuesta.json();
+
+        // Limpiamos el contenedor
+        contenedor.innerHTML = "";
+
+        // Generamos el HTML para cada foto
+        fotos.forEach(foto => {
+            const fotoCard = document.createElement("div");
+            fotoCard.classList.add("foto-card");
+            fotoCard.innerHTML = `
+                <img src="${foto.url_imagen}" alt="${foto.titulo || 'Foto de la iglesia'}" loading="lazy">
+                ${foto.titulo ? `<p class="foto-titulo">${foto.titulo}</p>` : ''}
+            `;
+            contenedor.appendChild(fotoCard);
+        });
+
+    } catch (error) {
+        console.error("Error cargando la galería:", error);
+    }
+};
+
+// Lo llamamos dentro del DOMContentLoaded
+document.addEventListener("DOMContentLoaded", () => {
+    // ... tus otras funciones (devocionales, etc.)
+    cargarGaleria();
+});
