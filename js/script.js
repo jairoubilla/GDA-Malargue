@@ -403,7 +403,10 @@ document.addEventListener("DOMContentLoaded", () => {
 // =========================================================
 const cargarGaleria = async () => {
     const contenedor = document.getElementById("galeria-contenedor");
-    if (!contenedor) return;
+    if (!contenedor) {
+        console.error("No se encontró el elemento #galeria-contenedor en el HTML");
+        return;
+    }
 
     try {
         // Pedimos todas las fotos ordenadas de la más reciente a la más vieja
@@ -415,10 +418,19 @@ const cargarGaleria = async () => {
             }
         });
 
+        if (!respuesta.ok) {
+            throw new Error(`Error en la consulta: ${respuesta.statusText}`);
+        }
+
         const fotos = await respuesta.json();
 
         // Limpiamos el contenedor
         contenedor.innerHTML = "";
+
+        if (fotos.length === 0) {
+            contenedor.innerHTML = "<p>No hay fotos cargadas aún.</p>";
+            return;
+        }
 
         // Generamos el HTML para cada foto
         fotos.forEach(foto => {
